@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Администрирование — ГосУправление</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand__logo">◉</span>
+        <span class="brand__name">ГосУправление</span>
+      </div>
+      <nav class="nav">
+        <a class="nav__item" href="index.html">Дашборд</a>
+        <a class="nav__item" href="tasks.html">Задания</a>
+        <a class="nav__item" href="documents.html">Документы</a>
+        <a class="nav__item" href="reports.html">Отчёты</a>
+        <a class="nav__item" href="chat.html">Чат</a>
+        <a class="nav__item nav__item--push nav__item--active" href="admin.html">Администрирование</a>
+      </nav>
+      <div class="profile-card">
+        <div class="profile-card__name">Иванов И.И.</div>
+        <div class="profile-card__role">Администратор</div>
+      </div>
+    </aside>
+
+    <main class="content">
+      <header class="topbar">
+        <p class="topbar__title">Управление образования Кировского муниципального округа</p>
+        <div class="topbar__right">
+          <button type="button" class="topbar__bell" aria-label="Уведомления"><span class="topbar__badge">3</span></button>
+          <div class="topbar__user">
+            <span class="topbar__avatar">ИП</span>
+            <span>Иванов П.С.</span>
+          </div>
+        </div>
+      </header>
+
+      <div class="page-head">
+        <h1 class="page-head__title">Администрирование</h1>
+        <button type="button" class="btn">+ Пользователь</button>
+      </div>
+
+      <section class="card table-shell">
+        <h2 class="section-title">Пользователи системы</h2>
+        <div class="table-wrap">
+          <table class="table table--simple">
+            <thead>
+              <tr>
+                <th>ФИО</th>
+                <th>Email</th>
+                <th>Роль</th>
+                <th>Отдел</th>
+                <th>Статус</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Иванов П.С.</td>
+                <td>ivanov@edu.gov.local</td>
+                <td>Администратор</td>
+                <td>Управление</td>
+                <td><span class="badge success">Активен</span></td>
+              </tr>
+              <tr>
+                <td>Петрова А.В.</td>
+                <td>petrova@edu.gov.local</td>
+                <td>Специалист</td>
+                <td>Аналитика</td>
+                <td><span class="badge success">Активен</span></td>
+              </tr>
+              <tr>
+                <td>Сидоров К.М.</td>
+                <td>sidorov@edu.gov.local</td>
+                <td>Юрист</td>
+                <td>Юридический</td>
+                <td><span class="badge warning">На модерации</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card admin-cards">
+        <article class="admin-mini">
+          <h3>Журнал действий</h3>
+          <p class="muted">Последние события: входы, смена ролей, экспорт отчётов.</p>
+          <button type="button" class="btn btn--ghost">Открыть журнал</button>
+        </article>
+        <article class="admin-mini">
+          <h3>Настройки организации</h3>
+          <p class="muted">Название, контакты, список отделов и школьных подразделений.</p>
+          <button type="button" class="btn btn--ghost">Редактировать</button>
+        </article>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

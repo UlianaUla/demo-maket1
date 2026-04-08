@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Новый документ — ГосУправление</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="body--modal-page">
+  <div class="app app--compact">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand__logo">◉</span>
+        <span class="brand__name">ГосУправление</span>
+      </div>
+      <nav class="nav">
+        <a class="nav__item" href="index.html">Дашборд</a>
+        <a class="nav__item" href="tasks.html">Задания</a>
+        <a class="nav__item nav__item--active" href="documents.html">Документы</a>
+        <a class="nav__item" href="reports.html">Отчёты</a>
+        <a class="nav__item" href="chat.html">Чат</a>
+        <a class="nav__item nav__item--push" href="admin.html">Администрирование</a>
+      </nav>
+      <div class="profile-card">
+        <div class="profile-card__name">Иванов И.И.</div>
+        <div class="profile-card__role">Администратор</div>
+      </div>
+    </aside>
+
+    <main class="content content--overlay">
+      <div class="backdrop" aria-hidden="true"></div>
+      <div class="modal-sheet">
+        <header class="modal-sheet__head">
+          <h2 class="modal-sheet__title">Новый документ</h2>
+          <a class="modal-sheet__close" href="documents.html" aria-label="Закрыть">×</a>
+        </header>
+        <form class="modal-form" action="documents.html">
+          <label class="field field--block">
+            <span class="field__label">Название / тема</span>
+            <input type="text" class="input input--text" placeholder="Краткое название документа" required>
+          </label>
+          <div class="modal-form__row">
+            <label class="field field--block">
+              <span class="field__label">Тип</span>
+              <select class="input input--select"><option>Приказ</option><option>Письмо</option><option>Служебная записка</option></select>
+            </label>
+            <label class="field field--block">
+              <span class="field__label">Ответственный</span>
+              <select class="input input--select"><option>Выберите сотрудника</option><option>Петрова А.В.</option></select>
+            </label>
+          </div>
+          <label class="field field--block">
+            <span class="field__label">Комментарий</span>
+            <textarea class="input input--area" rows="3" placeholder="Дополнительные сведения..."></textarea>
+          </label>
+          <footer class="modal-sheet__foot">
+            <a class="btn btn--ghost" href="documents.html">Отмена</a>
+            <button type="submit" class="btn">Сохранить</button>
+          </footer>
+        </form>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

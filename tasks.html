@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Задания — ГосУправление</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand__logo">◉</span>
+        <span class="brand__name">ГосУправление</span>
+      </div>
+      <nav class="nav">
+        <a class="nav__item" href="index.html">Дашборд</a>
+        <a class="nav__item nav__item--active" href="tasks.html">Задания</a>
+        <a class="nav__item" href="documents.html">Документы</a>
+        <a class="nav__item" href="reports.html">Отчёты</a>
+        <a class="nav__item" href="chat.html">Чат</a>
+        <a class="nav__item nav__item--push" href="admin.html">Администрирование</a>
+      </nav>
+      <div class="profile-card">
+        <div class="profile-card__name">Иванов И.И.</div>
+        <div class="profile-card__role">Администратор</div>
+      </div>
+    </aside>
+
+    <main class="content">
+      <header class="topbar">
+        <p class="topbar__title">Управление образования Кировского муниципального округа</p>
+        <div class="topbar__right">
+          <button type="button" class="topbar__bell" aria-label="Уведомления"><span class="topbar__badge">3</span></button>
+          <div class="topbar__user">
+            <span class="topbar__avatar">ИП</span>
+            <span>Иванов П.С.</span>
+          </div>
+        </div>
+      </header>
+
+      <div class="page-head">
+        <h1 class="page-head__title">Задания</h1>
+        <a class="btn" href="task-new.html">+ Создать</a>
+      </div>
+
+      <section class="card filters-card">
+        <div class="filters">
+          <label class="field">
+            <span class="field__label">Отдел</span>
+            <select class="input input--select">
+              <option>Все отделы</option>
+              <option>Отдел образования</option>
+              <option>Финансовый отдел</option>
+            </select>
+          </label>
+          <label class="field">
+            <span class="field__label">Статус</span>
+            <select class="input input--select">
+              <option>Все статусы</option>
+              <option>В работе</option>
+              <option>Выполнено</option>
+            </select>
+          </label>
+          <label class="field">
+            <span class="field__label">Период</span>
+            <select class="input input--select">
+              <option>За всё время</option>
+              <option>За месяц</option>
+            </select>
+          </label>
+          <label class="field field--grow">
+            <span class="field__label">Поиск</span>
+            <div class="input input--search">
+              <span class="input__icon" aria-hidden="true">⌕</span>
+              <input type="search" placeholder="Поиск по названию, исполнителю или номеру..." class="input__control">
+            </div>
+          </label>
+        </div>
+      </section>
+
+      <section class="card table-shell">
+        <div class="table-wrap table-wrap--tasks">
+          <table class="table table--tasks">
+            <thead>
+              <tr>
+                <th class="th-check"><input type="checkbox" aria-label="Выбрать все"></th>
+                <th>Задание</th>
+                <th>Отдел / исполнитель</th>
+                <th>Срок</th>
+                <th>Статус</th>
+                <th>Приоритет</th>
+                <th class="th-actions">Действия</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><input type="checkbox" aria-label="Выбрать строку"></td>
+                <td>
+                  <div class="task-cell"><strong>Подготовка отчёта по итогам года</strong><span class="task-cell__id">№ 2024-0142</span></div>
+                </td>
+                <td><div class="two-line">Отдел образования<span>Петрова А.В.</span></div></td>
+                <td>15.04.2024</td>
+                <td><span class="pill pill--done"><i></i> Выполнено</span></td>
+                <td><span class="prio prio--low">Низкий</span></td>
+                <td class="td-actions">
+                  <a class="icon-btn" href="task-detail.html" title="Просмотр">◎</a>
+                  <button type="button" class="icon-btn" title="Передать">⇄</button>
+                  <button type="button" class="icon-btn" title="Завершить">✓</button>
+                </td>
+              </tr>
+              <tr>
+                <td><input type="checkbox" aria-label="Выбрать строку"></td>
+                <td>
+                  <div class="task-cell"><strong>Ревизия учебных программ</strong><span class="task-cell__id">№ 2024-0188</span></div>
+                </td>
+                <td><div class="two-line">Методический отдел<span>Сидоров К.М.</span></div></td>
+                <td>20.04.2024</td>
+                <td><span class="pill pill--work"><i></i> В работе</span></td>
+                <td><span class="prio prio--mid">Средний</span></td>
+                <td class="td-actions">
+                  <a class="icon-btn" href="task-detail.html" title="Просмотр">◎</a>
+                  <button type="button" class="icon-btn" title="Передать">⇄</button>
+                  <button type="button" class="icon-btn" title="Завершить">✓</button>
+                </td>
+              </tr>
+              <tr>
+                <td><input type="checkbox" aria-label="Выбрать строку"></td>
+                <td>
+                  <div class="task-cell"><strong>Согласование бюджета на ремонт</strong><span class="task-cell__id">№ 2024-0091</span></div>
+                </td>
+                <td><div class="two-line">Финансовый отдел<span>Козлова Н.И.</span></div></td>
+                <td><span class="deadline-overdue">10.02.2024</span></td>
+                <td><span class="pill pill--review"><i></i> На проверке</span></td>
+                <td><span class="prio prio--high">Высокий</span></td>
+                <td class="td-actions">
+                  <a class="icon-btn" href="task-detail.html" title="Просмотр">◎</a>
+                  <button type="button" class="icon-btn" title="Передать">⇄</button>
+                  <button type="button" class="icon-btn" title="Завершить">✓</button>
+                </td>
+              </tr>
+              <tr>
+                <td><input type="checkbox" aria-label="Выбрать строку"></td>
+                <td>
+                  <div class="task-cell"><strong>Мониторинг качества питания</strong><span class="task-cell__id">№ 2024-0203</span></div>
+                </td>
+                <td><div class="two-line">Отдел аналитики<span>Морозов А.Н.</span></div></td>
+                <td><span class="deadline-overdue">05.03.2024</span></td>
+                <td><span class="pill pill--late"><i></i> Просрочено</span></td>
+                <td><span class="prio prio--high">Высокий</span></td>
+                <td class="td-actions">
+                  <a class="icon-btn" href="task-detail.html" title="Просмотр">◎</a>
+                  <button type="button" class="icon-btn" title="Передать">⇄</button>
+                  <button type="button" class="icon-btn" title="Завершить">✓</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-footer">
+          <span class="table-footer__meta">Показано 10 из 47 заданий</span>
+          <nav class="pagination" aria-label="Страницы">
+            <button type="button" class="pagination__btn" disabled aria-label="Назад">‹</button>
+            <button type="button" class="pagination__num pagination__num--active">1</button>
+            <button type="button" class="pagination__num">2</button>
+            <button type="button" class="pagination__num">3</button>
+            <button type="button" class="pagination__num">4</button>
+            <button type="button" class="pagination__num">5</button>
+            <button type="button" class="pagination__btn" aria-label="Вперёд">›</button>
+          </nav>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

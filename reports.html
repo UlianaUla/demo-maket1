@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Отчёты — ГосУправление</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand__logo">◉</span>
+        <span class="brand__name">ГосУправление</span>
+      </div>
+      <nav class="nav">
+        <a class="nav__item" href="index.html">Дашборд</a>
+        <a class="nav__item" href="tasks.html">Задания</a>
+        <a class="nav__item" href="documents.html">Документы</a>
+        <a class="nav__item nav__item--active" href="reports.html">Отчёты</a>
+        <a class="nav__item" href="chat.html">Чат</a>
+        <a class="nav__item nav__item--push" href="admin.html">Администрирование</a>
+      </nav>
+      <div class="profile-card">
+        <div class="profile-card__name">Иванов И.И.</div>
+        <div class="profile-card__role">Администратор</div>
+      </div>
+    </aside>
+
+    <main class="content">
+      <header class="topbar">
+        <p class="topbar__title">Управление образования Кировского муниципального округа</p>
+        <div class="topbar__right">
+          <button type="button" class="topbar__bell" aria-label="Уведомления"><span class="topbar__badge">3</span></button>
+          <div class="topbar__user">
+            <span class="topbar__avatar">ИП</span>
+            <span>Иванов П.С.</span>
+          </div>
+        </div>
+      </header>
+
+      <div class="page-head">
+        <h1 class="page-head__title">Отчёты</h1>
+        <button type="button" class="btn btn--ghost">Экспорт PDF</button>
+      </div>
+
+      <section class="reports-grid">
+        <article class="card report-card">
+          <h3>Задания по статусам</h3>
+          <div class="report-card__chart">
+            <div class="bar-row"><span>Выполнено</span><div class="bar-track"><i style="width:62%"></i></div><b>62%</b></div>
+            <div class="bar-row"><span>В работе</span><div class="bar-track"><i style="width:27%"></i></div><b>27%</b></div>
+            <div class="bar-row"><span>На проверке</span><div class="bar-track"><i style="width:8%"></i></div><b>8%</b></div>
+            <div class="bar-row"><span>Просрочено</span><div class="bar-track bar-track--danger"><i style="width:3%"></i></div><b>3%</b></div>
+          </div>
+        </article>
+        <article class="card report-card">
+          <h3>Документы за квартал</h3>
+          <div class="report-card__chart">
+            <div class="bar-row"><span>Входящие</span><div class="bar-track"><i style="width:45%"></i></div><b>124</b></div>
+            <div class="bar-row"><span>Исходящие</span><div class="bar-track"><i style="width:32%"></i></div><b>88</b></div>
+            <div class="bar-row"><span>Внутренние</span><div class="bar-track"><i style="width:23%"></i></div><b>63</b></div>
+          </div>
+        </article>
+        <article class="card report-card report-card--wide">
+          <h3>Сводка по отделам</h3>
+          <table class="table table--simple">
+            <thead>
+              <tr><th>Отдел</th><th>Активные задания</th><th>Просроченные</th><th>Средний срок (дн.)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Отдел образования</td><td>18</td><td class="deadline-overdue">2</td><td>12</td></tr>
+              <tr><td>Финансовый отдел</td><td>9</td><td>1</td><td>9</td></tr>
+              <tr><td>Методический отдел</td><td>11</td><td>0</td><td>14</td></tr>
+              <tr><td>Юридический отдел</td><td>6</td><td>2</td><td>11</td></tr>
+            </tbody>
+          </table>
+        </article>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

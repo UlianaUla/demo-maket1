@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Карточка задания — ГосУправление</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="body--modal-page">
+  <div class="app app--compact">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand__logo">◉</span>
+        <span class="brand__name">ГосУправление</span>
+      </div>
+      <nav class="nav">
+        <a class="nav__item" href="index.html">Дашборд</a>
+        <a class="nav__item nav__item--active" href="tasks.html">Задания</a>
+        <a class="nav__item" href="documents.html">Документы</a>
+        <a class="nav__item" href="reports.html">Отчёты</a>
+        <a class="nav__item" href="chat.html">Чат</a>
+        <a class="nav__item nav__item--push" href="admin.html">Администрирование</a>
+      </nav>
+      <div class="profile-card">
+        <div class="profile-card__name">Иванов И.И.</div>
+        <div class="profile-card__role">Администратор</div>
+      </div>
+    </aside>
+
+    <main class="content content--overlay">
+      <div class="backdrop" aria-hidden="true"></div>
+      <article class="modal-sheet modal-sheet--detail">
+        <header class="detail-head">
+          <div class="detail-badges">
+            <span class="badge-tag badge-tag--danger">Высокий</span>
+            <span class="badge-tag badge-tag--muted">В работе</span>
+          </div>
+          <a class="modal-sheet__close" href="tasks.html" aria-label="Закрыть">×</a>
+          <h2 class="detail-title">Подготовка отчёта по бюджету за Q3</h2>
+        </header>
+        <section class="detail-section">
+          <h3 class="detail-kicker">Описание задания</h3>
+          <p class="detail-text">Подготовить полный финансовый отчёт за третий квартал 2025 года: анализ доходов и расходов, сравнение с планом, сводную таблицу. Документ согласовать с бухгалтерией и юридическим отделом.</p>
+        </section>
+        <section class="detail-section">
+          <h3 class="detail-kicker">Детали задания</h3>
+          <div class="detail-grid">
+            <div class="detail-cell"><span class="detail-label">Департамент</span><span class="detail-value">Финансовый отдел</span></div>
+            <div class="detail-cell"><span class="detail-label">Исполнитель</span><span class="detail-value detail-value--with-avatar"><span class="mini-avatar">П</span>Петрова А.С.</span></div>
+            <div class="detail-cell"><span class="detail-label">Срок выполнения</span><span class="detail-value">📅 15 августа 2025</span></div>
+            <div class="detail-cell"><span class="detail-label">Приоритет</span><span class="detail-value detail-value--danger">▲ Высокий</span></div>
+            <div class="detail-cell"><span class="detail-label">Статус</span><span class="detail-value detail-value--warn">◷ В работе</span></div>
+            <div class="detail-cell"><span class="detail-label">Создано</span><span class="detail-value">📅 01 июля 2025</span></div>
+          </div>
+        </section>
+        <section class="detail-section">
+          <h3 class="detail-kicker">История изменений</h3>
+          <ul class="timeline">
+            <li class="timeline__item timeline__item--blue"><div class="timeline__body"><p>Задание создано и назначено исполнителю</p><small>Иванов И.П.</small></div><time>01.07.2025</time></li>
+            <li class="timeline__item timeline__item--green"><div class="timeline__body"><p>Статус изменён: Новое → В работе</p><small>Петрова А.С.</small></div><time>05.07.2025</time></li>
+            <li class="timeline__item timeline__item--orange"><div class="timeline__body"><p>Приоритет повышен до «Высокий»</p><small>Иванов И.П.</small></div><time>10.07.2025</time></li>
+            <li class="timeline__item timeline__item--purple"><div class="timeline__body"><p>Добавлен комментарий с уточнениями</p><small>Сидоров К.В.</small></div><time>18.07.2025</time></li>
+          </ul>
+        </section>
+      </article>
+    </main>
+  </div>
+</body>
+</html>

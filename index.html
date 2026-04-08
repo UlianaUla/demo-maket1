@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ГосУправление - Дашборд</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand__logo">◉</span>
+        <span class="brand__name">ГосУправление</span>
+      </div>
+
+      <nav class="nav">
+        <a class="nav__item nav__item--active" href="index.html">Дашборд</a>
+        <a class="nav__item" href="tasks.html">Задания</a>
+        <a class="nav__item" href="documents.html">Документы</a>
+        <a class="nav__item" href="reports.html">Отчёты</a>
+        <a class="nav__item" href="chat.html">Чат</a>
+        <a class="nav__item nav__item--push" href="admin.html">Администрирование</a>
+      </nav>
+
+      <div class="profile-card">
+        <div class="profile-card__name">Иванов И.И.</div>
+        <div class="profile-card__role">Администратор</div>
+      </div>
+    </aside>
+
+    <main class="content">
+      <header class="topbar">
+        <p class="topbar__title">Управление образования Кировского муниципального округа</p>
+        <div class="topbar__right">
+          <button type="button" class="topbar__bell" aria-label="Уведомления"><span class="topbar__badge">3</span></button>
+          <div class="topbar__user">
+            <span class="topbar__avatar">ИП</span>
+            <span>Иванов П.С.</span>
+          </div>
+        </div>
+      </header>
+
+      <section class="stats">
+        <a class="card stat-card" href="tasks.html">
+          <h3>Активные задания</h3>
+          <p class="stat-card__value">47</p>
+          <span class="stat-card__meta">+3 за сегодня</span>
+        </a>
+        <a class="card stat-card" href="tasks.html">
+          <h3>Просроченные задания</h3>
+          <p class="stat-card__value danger">5</p>
+          <span class="stat-card__meta">Требуют внимания</span>
+        </a>
+        <a class="card stat-card" href="reports.html">
+          <h3>Выполнено за месяц</h3>
+          <p class="stat-card__value">32</p>
+          <span class="stat-card__meta">из 73 запланированных</span>
+        </a>
+        <a class="card stat-card" href="admin.html">
+          <h3>Сотрудники</h3>
+          <p class="stat-card__value">18</p>
+          <span class="stat-card__meta">в 4 отделах</span>
+        </a>
+      </section>
+
+      <section class="dashboard-grid">
+        <article class="card load-card">
+          <h3 class="load-card__title"><a href="reports.html">Загрузка сотрудников</a></h3>
+          <ul class="progress-list">
+            <li><span>Петров И.В.</span><div><i style="width:87%"></i></div><b>87%</b></li>
+            <li><span>Сидоров Е.А.</span><div><i style="width:74%"></i></div><b>74%</b></li>
+            <li><span>Козлов Д.М.</span><div><i style="width:65%"></i></div><b>65%</b></li>
+            <li><span>Новикова О.С.</span><div><i style="width:58%"></i></div><b>58%</b></li>
+            <li><span>Морозов А.Н.</span><div><i style="width:45%"></i></div><b>45%</b></li>
+            <li><span>Волков Т.Р.</span><div><i style="width:32%"></i></div><b>32%</b></li>
+          </ul>
+        </article>
+
+        <article class="card overdue-card">
+          <h3 class="overdue-card__title"><a href="tasks.html">Просроченные задания</a></h3>
+          <ul class="overdue-list">
+            <li><span>Подготовка отчёта по аттестации</span><b>просрочено 3 дня</b></li>
+            <li><span>Обновление учебных планов</span><b>просрочено 2 дня</b></li>
+            <li><span>Проверка документации школ</span><b>просрочено 1 день</b></li>
+            <li><span>Согласование бюджета на ремонт</span><b>просрочено 5 дней</b></li>
+            <li><span>Анализ успеваемости за четверть</span><b>просрочено 1 день</b></li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="card table-card">
+        <div class="table-card__header">
+          <h3><a class="table-card__title-link" href="documents.html">Документы</a></h3>
+          <a class="btn" href="document-new.html">+ Новый документ</a>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Рег. номер и дата</th>
+                <th>Отправитель</th>
+                <th>Тема документа</th>
+                <th>Ответственный</th>
+                <th>Статус документа</th>
+                <th>Текущий держатель</th>
+                <th>Срок исполнения</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>ВХ-001/2024</td>
+                <td>Министерство образования</td>
+                <td>О проведении мониторинга качества образования</td>
+                <td>Петрова А.В.</td>
+                <td><span class="badge success">На исполнении</span></td>
+                <td>Отдел аналитики</td>
+                <td>01.03.2024</td>
+              </tr>
+              <tr>
+                <td>ВХ-002/2024</td>
+                <td>Администрация округа</td>
+                <td>Запрос данных по капитальному ремонту школ</td>
+                <td>Сидоров К.М.</td>
+                <td><span class="badge warning">На рассмотрении</span></td>
+                <td>Начальник управления</td>
+                <td>25.01.2024</td>
+              </tr>
+              <tr>
+                <td>ВХ-003/2024</td>
+                <td>ГИБДД района</td>
+                <td>Согласование маршрутов школьных автобусов</td>
+                <td>Козлова Н.И.</td>
+                <td><span class="badge info">Новый</span></td>
+                <td>Канцелярия</td>
+                <td>15.02.2024</td>
+              </tr>
+              <tr>
+                <td>ВХ-004/2024</td>
+                <td>Прокуратура округа</td>
+                <td>Представление об устранении нарушений</td>
+                <td>Иванов П.С.</td>
+                <td><span class="badge danger">Просрочен</span></td>
+                <td>Юридический отдел</td>
+                <td>20.01.2024</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

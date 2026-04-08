@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Документы — ГосУправление</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="brand__logo">◉</span>
+        <span class="brand__name">ГосУправление</span>
+      </div>
+      <nav class="nav">
+        <a class="nav__item" href="index.html">Дашборд</a>
+        <a class="nav__item" href="tasks.html">Задания</a>
+        <a class="nav__item nav__item--active" href="documents.html">Документы</a>
+        <a class="nav__item" href="reports.html">Отчёты</a>
+        <a class="nav__item" href="chat.html">Чат</a>
+        <a class="nav__item nav__item--push" href="admin.html">Администрирование</a>
+      </nav>
+      <div class="profile-card">
+        <div class="profile-card__name">Иванов И.И.</div>
+        <div class="profile-card__role">Администратор</div>
+      </div>
+    </aside>
+
+    <main class="content">
+      <header class="topbar">
+        <p class="topbar__title">Управление образования Кировского муниципального округа</p>
+        <div class="topbar__right">
+          <button type="button" class="topbar__bell" aria-label="Уведомления"><span class="topbar__badge">3</span></button>
+          <div class="topbar__user">
+            <span class="topbar__avatar">ИП</span>
+            <span>Иванов П.С.</span>
+          </div>
+        </div>
+      </header>
+
+      <div class="page-head page-head--docs">
+        <h1 class="page-head__title">Документы</h1>
+        <div class="page-head__tools">
+          <div class="input input--search input--search--narrow">
+            <span class="input__icon" aria-hidden="true">⌕</span>
+            <input type="search" class="input__control" placeholder="Поиск документов...">
+          </div>
+          <a class="btn btn--ghost" href="document-transfer.html">Передать</a>
+          <a class="btn" href="document-new.html">+ Новый документ</a>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <a class="tabs__item tabs__item--active" href="documents.html">Входящие</a>
+        <a class="tabs__item" href="documents.html?tab=out">Исходящие</a>
+        <a class="tabs__item" href="documents.html?tab=inner">Внутренние</a>
+        <a class="tabs__item" href="documents.html?tab=archive">Архив</a>
+      </div>
+
+      <section class="card table-shell">
+        <div class="table-wrap">
+          <table class="table table--docs">
+            <thead>
+              <tr>
+                <th>Рег. номер и дата</th>
+                <th>Отправитель</th>
+                <th>Тема документа</th>
+                <th>Ответственный</th>
+                <th>Статус документа</th>
+                <th>Текущий держатель</th>
+                <th>Срок исполнения</th>
+                <th class="th-actions">Действия</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><div class="reg-cell">ВХ-001/2024<span>15.01.2024</span></div></td>
+                <td>Министерство образования</td>
+                <td>О проведении мониторинга качества образования в 2024 году</td>
+                <td>Петрова А.В.</td>
+                <td><span class="badge success">На исполнении</span></td>
+                <td>Отдел аналитики</td>
+                <td>01.03.2024</td>
+                <td class="td-actions td-actions--docs">
+                  <button type="button" class="icon-btn" title="Поделиться">⎘</button>
+                  <button type="button" class="icon-btn" title="Просмотр">◎</button>
+                  <button type="button" class="icon-btn" title="История">◷</button>
+                </td>
+              </tr>
+              <tr>
+                <td><div class="reg-cell">ВХ-002/2024<span>18.01.2024</span></div></td>
+                <td>Администрация округа</td>
+                <td>Запрос отчётности по капитальному ремонту</td>
+                <td>Сидоров К.М.</td>
+                <td><span class="badge warning">На рассмотрении</span></td>
+                <td>Начальник управления</td>
+                <td>25.01.2024</td>
+                <td class="td-actions td-actions--docs">
+                  <button type="button" class="icon-btn" title="Поделиться">⎘</button>
+                  <button type="button" class="icon-btn" title="Просмотр">◎</button>
+                  <button type="button" class="icon-btn" title="История">◷</button>
+                </td>
+              </tr>
+              <tr>
+                <td><div class="reg-cell">ВХ-003/2024<span>22.01.2024</span></div></td>
+                <td>Роспотребнадзор</td>
+                <td>Требования по санитарным нормам в столовых</td>
+                <td>Козлова Н.И.</td>
+                <td><span class="badge info">Новый</span></td>
+                <td>Канцелярия</td>
+                <td>15.02.2024</td>
+                <td class="td-actions td-actions--docs">
+                  <button type="button" class="icon-btn" title="Поделиться">⎘</button>
+                  <button type="button" class="icon-btn" title="Просмотр">◎</button>
+                  <button type="button" class="icon-btn" title="История">◷</button>
+                </td>
+              </tr>
+              <tr>
+                <td><div class="reg-cell">ВХ-004/2024<span>10.01.2024</span></div></td>
+                <td>Прокуратура</td>
+                <td>Представление об устранении нарушений</td>
+                <td>Иванов П.С.</td>
+                <td><span class="badge danger">Просрочен</span></td>
+                <td>Юридический отдел</td>
+                <td><span class="deadline-overdue">20.01.2024</span></td>
+                <td class="td-actions td-actions--docs">
+                  <button type="button" class="icon-btn" title="Поделиться">⎘</button>
+                  <button type="button" class="icon-btn" title="Просмотр">◎</button>
+                  <button type="button" class="icon-btn" title="История">◷</button>
+                </td>
+              </tr>
+              <tr>
+                <td><div class="reg-cell">ВХ-005/2024<span>28.01.2024</span></div></td>
+                <td>Комитет по образованию</td>
+                <td>Согласование плана мероприятий на год</td>
+                <td>Новикова О.С.</td>
+                <td><span class="badge purple">Согласование</span></td>
+                <td>Заместитель руководителя</td>
+                <td>05.03.2024</td>
+                <td class="td-actions td-actions--docs">
+                  <button type="button" class="icon-btn" title="Поделиться">⎘</button>
+                  <button type="button" class="icon-btn" title="Просмотр">◎</button>
+                  <button type="button" class="icon-btn" title="История">◷</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-footer">
+          <span class="table-footer__meta">Показано 8 из 47 документов</span>
+          <nav class="pagination" aria-label="Страницы">
+            <button type="button" class="pagination__btn" disabled aria-label="Назад">‹</button>
+            <button type="button" class="pagination__num pagination__num--active">1</button>
+            <button type="button" class="pagination__num">2</button>
+            <button type="button" class="pagination__num">3</button>
+            <button type="button" class="pagination__num">4</button>
+            <button type="button" class="pagination__num">5</button>
+            <button type="button" class="pagination__num">6</button>
+            <button type="button" class="pagination__btn" aria-label="Вперёд">›</button>
+          </nav>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
